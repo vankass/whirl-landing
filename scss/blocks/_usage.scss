@@ -1,63 +1,88 @@
 .usage {
-  background-color: #006b99;
-  padding: 80px 320px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+    background-color: #006b99;
+    padding: 80px 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
-  @include desktop {
-    padding: 60px 100px;
-  }
-
-  @include tablet {
-    padding: 30px 50px;
-  }
-
-  @include mobile {
-    text-align: center;
-  }
-
-  &__title {
-    text-wrap-mode: nowrap;
-  }
-
-  &__subtitle {
-    text-wrap-mode: nowrap;
-  }
-
-  &__img {
-    margin-right: auto;
-    padding-right: 150px;
+    @include desktop {
+        padding: 60px 100px;
+    }
 
     @include tablet {
-      padding-right: 40px;
+        padding: 30px 50px;
     }
 
     @include mobile {
-        margin-right: 0;
-        padding-right: 0;
-    }
-  }
-
-  &__img img {
-    @include tablet {
-      width: 300px;
+        text-align: center;
     }
 
-    @include mobile {
-        display: none;
+    @include mobile-small {
+        padding: 24px 16px;
+        box-sizing: border-box;
     }
-  }
 
-  &__list {
-    padding: 0;
-  }
+    &__title {
+        text-wrap-mode: nowrap;
 
-  &__list-item {
-    margin-bottom: 12px;
-  }
+        @include mobile-small {
+            white-space: normal;
+            text-wrap-mode: wrap;
+            font-size: 24px;
+            line-height: 1.2;
+        }
+    }
 
-  &__list-item img {
-    margin-right: 6px;
-  }
+    &__subtitle {
+        text-wrap-mode: nowrap;
+
+        @include mobile-small {
+            white-space: normal;
+            text-wrap-mode: wrap;
+            font-size: 16px;
+            line-height: 22px;
+        }
+    }
+
+    &__img {
+        margin-right: auto;
+        padding-right: 150px;
+
+        @include tablet {
+            padding-right: 40px;
+        }
+
+        @include mobile {
+            margin-right: 0;
+            padding-right: 0;
+        }
+    }
+
+    &__img img {
+        @include tablet {
+            width: 300px;
+        }
+
+        @include mobile {
+            display: none;
+        }
+    }
+
+    &__list {
+        padding: 0;
+    }
+
+    &__list-item {
+        margin-bottom: 12px;
+
+        @include mobile-small {
+            margin-bottom: 8px;
+            font-size: 14px;
+            line-height: 20px;
+        }
+    }
+
+    &__list-item img {
+        margin-right: 6px;
+    }
 }

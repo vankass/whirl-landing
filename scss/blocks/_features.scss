@@ -1,102 +1,157 @@
 .features {
-  background-color: #f7f9fa;
-  padding: 80px 150px;
-
-  @include desktop {
-    padding: 40px 80px;
-  }
-
-  @include tablet {
-    padding: 30px 30px;
-  }
-
-  @include mobile {
-    text-align: center;
-  }
-
-  &__body {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    @include mobile {
-      justify-content: center;
-      margin-top: 50px;
-    }
-  }
-
-  &__item-button {
-    display: flex;
-    align-items: center;
-    background-color: transparent;
-    border: 1px solid #cecac4;
-    border-left: 0;
-    border-right: 0;
-    width: 450px;
-    height: 64px;
-    cursor: pointer;
-
-    &.open {
-      border-bottom: none;
-    }
+    background-color: #f7f9fa;
+    padding: 80px 150px;
 
     @include desktop {
-      width: 400px;
-    }
-
-    @include mobile {
-      width: 430px;
-    }
-  }
-
-  &__item-header {
-      font-family: "Fraunces", sans-serif;
-      font-size: 21px;
-      font-weight: 400;
-      margin: 10px 0;
-      
-      color: #626a72;
-      transition: 0.6s ease-in-out;
-    &.open {
-      color: black;
-    }
-  }
-
-  &__item-img {
-    margin: 0 10px;
-    height: 32px;
-  }
-
-  &__item-arrow {
-    margin-left: auto;
-    margin-right: 10px;
-    height: 10px;
-  }
-
-  &__item-content {
-    max-height: 0;
-    overflow: hidden;
-    padding: 0 0 0 45px;
-    width: 330px;
-    transition: max-height 0.3s ease, padding 0.3s ease;
-
-    &.open {
-      max-height: 500px;
-      padding: 5px 0 14px 45px;
-    }
-  }
-
-  &__img img {
-    @include desktop {
-      width: 400px;
+        padding: 40px 80px;
     }
 
     @include tablet {
-      width: 340px;
+        padding: 30px 30px;
     }
 
     @include mobile {
-      display: none;
+        text-align: center;
     }
-  }
+
+    @include mobile-small {
+        padding: 24px 16px;
+    }
+
+    &__body {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        @include mobile {
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        @include mobile-small {
+            justify-content: stretch;
+            flex-direction: column;
+            margin-top: 24px;
+        }
+    }
+
+    &__title {
+        @include mobile {
+            font-size: 28px;
+            line-height: 1.2;
+        }
+
+        @include mobile-small {
+            font-size: 24px;
+            margin: 0 0 16px;
+        }
+    }
+
+    &__item-button {
+        display: flex;
+        align-items: center;
+        background-color: transparent;
+        border: 1px solid #cecac4;
+        border-left: 0;
+        border-right: 0;
+        width: 450px;
+        height: 64px;
+        cursor: pointer;
+
+        &.open {
+            border-bottom: none;
+        }
+
+        @include desktop {
+            width: 400px;
+        }
+
+        @include mobile {
+            width: 430px;
+        }
+
+        @include mobile-small {
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            height: auto;
+            min-height: 56px;
+            padding: 8px 0;
+            box-sizing: border-box;
+        }
+    }
+
+    &__item-header {
+        font-family: "Fraunces", sans-serif;
+        font-size: 21px;
+        font-weight: 400;
+        margin: 10px 0;
+        color: #626a72;
+        transition: 0.6s ease-in-out;
+
+        &.open {
+            color: black;
+        }
+
+        @include mobile-small {
+            font-size: 18px;
+            margin: 6px 0;
+        }
+    }
+
+    &__item-img {
+        margin: 0 10px;
+        height: 32px;
+
+        @include mobile-small {
+            margin: 0 8px;
+            height: 24px;
+        }
+    }
+
+    &__item-arrow {
+        margin-left: auto;
+        margin-right: 10px;
+        height: 10px;
+    }
+
+    &__item-content {
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 0 0 45px;
+        width: 330px;
+        transition:
+            max-height 0.3s ease,
+            padding 0.3s ease;
+
+        &.open {
+            max-height: 500px;
+            padding: 5px 0 14px 45px;
+        }
+
+        @include mobile-small {
+            width: 100%;
+            padding: 0 0 0 24px;
+            box-sizing: border-box;
+
+            &.open {
+                max-height: 1000px;
+                padding: 5px 0 14px 24px;
+            }
+        }
+    }
+
+    &__img img {
+        @include desktop {
+            width: 400px;
+        }
+
+        @include tablet {
+            width: 340px;
+        }
+
+        @include mobile {
+            display: none;
+        }
+    }
 }

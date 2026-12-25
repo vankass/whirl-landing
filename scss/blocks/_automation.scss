@@ -1,5 +1,5 @@
 .automation {
-  margin-top: 120px;
+    margin-top: 120px;
     @include desktop {
         margin-top: 70px;
     }
@@ -8,63 +8,98 @@
         margin-top: 50px;
     }
 
-  @include mobile {
-    margin-top: 40px;
-  }
-
-  &__main {
-    margin-bottom: 67px;
-    font-size: 18px;
-
     @include mobile {
-        margin-bottom: 30px;
-        text-align: center;
-    }
-  }
-
-  &__card-title {
-    text-wrap-mode: nowrap;
-
-    @include tablet {
-        font-size: 22px;
-    }
-  }
-
-  &__card-subtitle {
-    @include tablet {
-        font-size: 15px;
-    }
-  }
-
-  &__card-img {
-    @include mobile {
-        display: none;
-    }
-  }
-
-  &__cards {
-    display: flex;
-    align-items: first baseline;
-    gap: 10%;
-
-    @include desktop {
-        gap: 5%;
+        margin-top: 40px;
     }
 
-    @include tablet {
-        gap: 2%;
+    &__main {
+        margin-bottom: 67px;
+        font-size: 18px;
+
+        @include mobile {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        @include mobile-small {
+            font-size: 16px;
+            margin-bottom: 24px;
+        }
     }
 
-    @include mobile {
-        flex-direction: column;
-        align-items: center;
-    }
-  }
+    &__title {
+        @include tablet {
+            font-size: 36px;
+        }
 
-  &__card {
-    @include mobile {
-        text-align: center;
-        width: 300px;
+        @include mobile {
+            font-size: 28px;
+        }
+
+        @include mobile-small {
+            font-size: 24px;
+            line-height: 1.2;
+            margin: 0 0 16px;
+        }
     }
-  }
+
+    &__card-title {
+        text-wrap-mode: nowrap;
+
+        @include tablet {
+            font-size: 22px;
+        }
+
+        @include mobile-small {
+            white-space: normal;
+            text-wrap-mode: wrap;
+        }
+    }
+
+    &__card-subtitle {
+        @include tablet {
+            font-size: 15px;
+        }
+    }
+
+    &__card-img {
+        @include mobile {
+            display: none;
+        }
+    }
+
+    &__cards {
+        display: flex;
+        align-items: first baseline;
+        gap: 10%;
+
+        @include desktop {
+            gap: 5%;
+        }
+
+        @include tablet {
+            gap: 2%;
+        }
+
+        @include mobile {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        @include mobile-small {
+            gap: 24px;
+        }
+    }
+
+    &__card {
+        @include mobile {
+            text-align: center;
+            width: 300px;
+        }
+
+        @include mobile-small {
+            width: 100%;
+            max-width: 280px;
+        }
+    }
 }

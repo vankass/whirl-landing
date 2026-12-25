@@ -1,5 +1,5 @@
 .purchase {
-    background-color: #E6F7FF;
+    background-color: #e6f7ff;
     margin: 80px 0;
     padding: 64px;
 
@@ -16,26 +16,44 @@
         padding: 20px 30px;
     }
 
+    @include mobile-small {
+        padding: 20px 16px;
+        margin: 40px 0;
+        box-sizing: border-box;
+    }
+
     &__title {
         @include mobile {
             font-size: 35px;
+        }
+
+        @include mobile-small {
+            font-size: 26px;
+            line-height: 1.2;
         }
     }
 
     &__subtitle {
         margin-bottom: 30px;
+
+        @include mobile-small {
+            margin-bottom: 20px;
+        }
     }
 
     &__checks {
         margin-top: 18px;
         font-size: 13px;
-        color: #626A72;
+        color: #626a72;
 
         @include mobile {
             margin-top: 25px;
             display: flex;
             flex-direction: column;
+        }
 
+        @include mobile-small {
+            margin-top: 16px;
         }
     }
 
@@ -44,6 +62,11 @@
 
         @include mobile {
             margin-bottom: 10px;
+        }
+
+        @include mobile-small {
+            margin-right: 0;
+            margin-bottom: 8px;
         }
     }
 

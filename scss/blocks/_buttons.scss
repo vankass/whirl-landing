@@ -11,12 +11,18 @@
 .button {
     &--link {
         @include button(transparent, $color-primary);
+
+        @include mobile-small {
+            padding: 8px 20px;
+            font-size: 15px;
+            line-height: 24px;
+        }
     }
-    
+
     &--link:hover {
         text-decoration: underline;
     }
-    
+
     &--link-hero {
         display: flex;
         align-items: center;
@@ -25,12 +31,24 @@
 
     &--link-usage {
         @include button(transparent, white);
+
+        @include mobile-small {
+            padding: 8px 20px;
+            font-size: 15px;
+            line-height: 24px;
+        }
     }
 
     &--primary {
-        @include button($color-primary, white)
+        @include button($color-primary, white);
+
+        @include mobile-small {
+            padding: 8px 20px;
+            font-size: 15px;
+            line-height: 24px;
+        }
     }
-    
+
     &--primary:hover {
         background-color: $color-secondary;
     }
